@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jasveer Singh | Mobile platforms, agent systems, human judgment</title>
+<meta name="description" content="Jasveer Singh is an AI enabler and iOS engineer in Berlin. He builds typed, auditable agent systems and helps mobile engineers work effectively with AI.">
+<meta property="og:title" content="Jasveer Singh | Mobile platforms, agent systems, human judgment">
+<meta property="og:description" content="Jasveer Singh is an AI enabler and iOS engineer in Berlin. He builds typed, auditable agent systems and helps mobile engineers work effectively with AI.">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jasveer Singh",
+  "jobTitle": "Software Engineer, AI Enabler",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "AutoScout24"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Berlin",
+    "addressCountry": "DE"
+  },
+  "knowsAbout": [
+    "Mobile platforms",
+    "iOS engineering",
+    "AI-assisted engineering",
+    "Agent systems",
+    "Auditable agent swarms"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/singhjasveer/",
+    "https://x.com/_Jasveer_Singh_",
+    "https://singhjasveer.substack.com/",
+    "https://www.instagram.com/me._.Jazz/",
+    "https://github.com/jazz-mobility",
+    "https://github.com/jasveer-ai",
+    "https://stackoverflow.com/users/3159926/jasveer-singh",
+    "https://huggingface.co/JasveerSingh"
+  ]
+}
+</script>
+<style>
+:root{
+  --paper:#f7f3ea;
+  --ink:#15241c;
+  --muted:#43564a;
+  --saffron:#9b5700;
+  --saffron-rule:#d9a13a;
+  --line:#d6cdbc;
+  --forest:#0f2018;
+  --forest-ink:#f1ede2;
+  --forest-muted:#c4cdc1;
+  --display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --body:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"SFMono-Regular","SF Mono",Menlo,Consolas,monospace;
+  --max:1120px;
+  --gap:clamp(20px,5vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;overflow-wrap:break-word}
+a{color:var(--ink);text-decoration-color:var(--saffron-rule);text-underline-offset:.18em;overflow-wrap:anywhere}
+a:hover{text-decoration-color:var(--saffron)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:2px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:var(--gap);padding-right:var(--gap)}
+.skip{position:absolute;left:-999px;top:0;z-index:10;background:var(--forest);color:var(--forest-ink);padding:12px 16px;text-decoration:none}
+.skip:focus{left:var(--gap);top:12px}
+.site-head{border-bottom:1px solid var(--line)}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-size:1.15rem;font-weight:600;text-decoration:none}
+.site-head nav{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:.95rem}
+.site-head nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 2px;text-decoration:none}
+.site-head nav a[aria-current="page"]{border-bottom:2px solid var(--saffron)}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:32px;padding-top:clamp(48px,9vw,96px);padding-bottom:clamp(40px,7vw,72px);align-items:start}
+.hero-main{grid-column:1 / span 8}
+.role-panel{grid-column:9 / span 4;border-top:2px solid var(--saffron-rule);border-bottom:1px solid var(--line);padding:18px 0 22px}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron);margin:0 0 14px}
+h1{font-family:var(--display);font-size:clamp(2.4rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.015em;margin:0 0 22px;font-weight:600;text-wrap:balance}
+.lede{font-size:clamp(1.08rem,1.6vw,1.3rem);line-height:1.55;max-width:40ch;margin:0 0 16px}
+.support{color:var(--muted);max-width:44ch;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;text-decoration:none;font-weight:600;border-radius:2px;border:1px solid var(--ink)}
+.button.primary{background:var(--ink);color:var(--paper)}
+.button.primary:hover{background:var(--forest)}
+.button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+.button.secondary:hover{border-color:var(--ink)}
+.role-label{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron);margin:0 0 10px}
+.role-title{font-family:var(--display);font-size:1.3rem;line-height:1.2;margin:0 0 8px}
+.role-meta{color:var(--muted);margin:0;font-size:.95rem}
+.section{padding-top:clamp(40px,7vw,72px);padding-bottom:clamp(40px,7vw,72px);border-top:1px solid var(--line)}
+.section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(24px,4vw,40px)}
+h2{font-family:var(--display);font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.08;margin:0;font-weight:600}
+.section-kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
+.case-study{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:28px;border-top:2px solid var(--saffron-rule);padding-top:26px}
+.case-main{grid-column:1 / span 8}
+.case-facts{grid-column:9 / span 4;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.case-main h3{font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 10px}
+.case-lede{font-size:1.12rem;margin:0 0 14px}
+.case-points{margin:0 0 20px;padding-left:1.15em}
+.case-points li{margin:8px 0}
+.pipeline{font-family:var(--mono);font-size:.86rem;line-height:1.8;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 18px}
+.pipeline span{color:var(--saffron);padding:0 .35em}
+.fact-label{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);margin:12px 0 0}
+.fact-value{margin:0 0 8px}
+.text-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.writing-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.writing-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;row-gap:4px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.writing-list a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-size:1.18rem;line-height:1.3;text-decoration:none}
+.writing-list a:hover{text-decoration:underline}
+.writing-list time{font-family:var(--mono);font-size:.82rem;color:var(--muted);white-space:nowrap}
+.exp-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(28px,5vw,56px)}
+.exp-col{grid-column:1 / span 8}
+.principles{grid-column:9 / span 4;border-left:1px solid var(--line);padding-left:clamp(20px,3vw,32px)}
+.timeline{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.timeline li{display:grid;grid-template-columns:11rem minmax(0,1fr);column-gap:20px;row-gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.t-when{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.t-what strong{display:block;font-family:var(--display);font-size:1.08rem;line-height:1.25}
+.t-what span{color:var(--muted);font-size:.96rem}
+.principles h3{font-family:var(--display);font-size:1.25rem;margin:0 0 14px}
+.principles dl{margin:0}
+.principles dt{font-weight:600;margin-top:14px}
+.principles dd{margin:2px 0 0;color:var(--muted)}
+.contact{background:var(--forest);color:var(--forest-ink);padding:clamp(40px,7vw,72px) 0;margin-top:clamp(40px,7vw,72px)}
+.contact a{color:var(--forest-ink);text-decoration-color:var(--saffron-rule)}
+.contact-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(24px,4vw,40px)}
+.contact-intro{grid-column:1 / span 6}
+.contact-grid .link-group{grid-column:span 3}
+.contact h2{font-size:clamp(1.7rem,3vw,2.3rem);color:var(--forest-ink)}
+.contact p{color:var(--forest-muted);max-width:40ch}
+.contact h3{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron-rule);margin:0 0 12px}
+.contact ul{list-style:none;margin:0;padding:0}
+.contact li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;text-decoration:none}
+.contact li a:hover{text-decoration:underline}
+.contact-intro p + p{margin-top:12px}
+.vision-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-top:40px}
+  .hero-main,.role-panel{grid-column:auto}
+  .role-panel{margin-top:8px}
+  .case-study{grid-template-columns:1fr}
+  .case-main,.case-facts{grid-column:auto}
+  .case-facts{margin-top:4px}
+  .writing-list li{grid-template-columns:1fr}
+  .writing-list time{order:-1}
+  .exp-grid{grid-template-columns:1fr}
+  .exp-col,.principles{grid-column:auto}
+  .principles{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:24px}
+  .timeline li{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-intro,.contact-grid .link-group{grid-column:auto}
+}
+@media print{
+  body{background:#fff;color:#000;font-size:12pt}
+  .site-head,.skip{display:none}
+  .contact{background:#fff;color:#000;border-top:1px solid #000;margin-top:24px}
+  .contact a,.contact p,.contact h2,.contact h3{color:#000}
+  a{color:#000;text-decoration-color:#000}
+  .section{padding-top:18px;padding-bottom:18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="index.html">Jasveer Singh</a>
+    <nav aria-label="Main">
+      <a href="portfolio.html" aria-current="page">Jasveer</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-main">
+      <p class="eyebrow">Jasveer Singh</p>
+      <h1 id="hero-title">Mobile platforms. Agent systems. Human judgment.</h1>
+      <p class="lede">AI enabler and iOS engineer in Berlin. At AutoScout24, he helps mobile engineers work effectively with AI. His public build work focuses on typed, auditable agent systems.</p>
+      <p class="support">Fifteen years across mobile platforms, now focused on dependable AI-assisted engineering.</p>
+      <div class="cta-row">
+        <a class="button primary" href="https://github.com/jasveer-ai/agent-swarm-framework">Read Agent Swarm Framework</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/singhjasveer/">Connect on LinkedIn</a>
+      </div>
+    </div>
+    <aside class="role-panel" aria-label="Current role">
+      <p class="role-label">Current role</p>
+      <p class="role-title">Software Engineer, AI Enabler</p>
+      <p class="role-meta">AutoScout24<br>Berlin, Germany</p>
+    </aside>
+  </section>
+  <section class="section wrap" aria-labelledby="build-title">
+    <div class="section-head">
+      <h2 id="build-title">Selected build</h2>
+      <p class="section-kicker">One system, shown in full</p>
+    </div>
+    <article class="case-study">
+      <div class="case-main">
+        <h3>Agent Swarm Framework</h3>
+        <p class="case-lede">A typed, provider-configurable runtime for auditable agent swarms.</p>
+        <ul class="case-points">
+          <li>Caller-controlled overseer, capability-aware routing, explicit access boundaries, complete message-bus record.</li>
+          <li>Pydantic validates every generated plan, task outcome, and review decision.</li>
+          <li>It independently implements a focused subset of the NVIDIA-labs OO Agents model and explicitly does not claim feature parity.</li>
+        </ul>
+        <p class="pipeline">Typed plan <span aria-hidden="true">→</span> Capability routing <span aria-hidden="true">→</span> Typed review <span aria-hidden="true">→</span> Audit record</p>
+        <p><a class="text-link" href="https://github.com/jasveer-ai/agent-swarm-framework">github.com/jasveer-ai/agent-swarm-framework</a></p>
+      </div>
+      <aside class="case-facts" aria-label="Project facts">
+        <p class="fact-label">Language</p>
+        <p class="fact-value">Python</p>
+        <p class="fact-label">License</p>
+        <p class="fact-value">MIT</p>
+        <p class="fact-label">Status</p>
+        <p class="fact-value">alpha</p>
+        <p><a class="text-link" href="https://github.com/jasveer-ai/agent-swarm-framework">View the repository</a></p>
+      </aside>
+    </article>
+  </section>
+  <section class="section wrap" aria-labelledby="writing-title">
+    <div class="section-head">
+      <h2 id="writing-title">Writing</h2>
+      <p class="section-kicker">Recent notes and essays</p>
+    </div>
+    <ul class="writing-list">
+      <li><a href="https://singhjasveer.substack.com/p/what-ai-actually-is">What AI actually is?</a><time datetime="2026-11-15">2026-11-15</time></li>
+      <li><a href="https://singhjasveer.substack.com/p/why-inclusivity-matters-in-platform">Why Inclusivity Matters in Platform Design</a><time datetime="2026-11-13">2026-11-13</time></li>
+      <li><a href="https://www.linkedin.com/posts/singhjasveer_why-ai-makes-you-100x-faster-but-not-your-activity-7526512818184073216-1nvP">Why AI makes you 100x faster but not your company</a><time datetime="2026-11-12">2026-11-12</time></li>
+      <li><a href="https://singhjasveer.substack.com/p/the-first-time-i-hit-publish">The First Time I Hit Publish</a><time datetime="2025-06-07">2025-06-07</time></li>
+    </ul>
+  </section>
+  <section class="section wrap" aria-labelledby="experience-title">
+    <div class="section-head">
+      <h2 id="experience-title">Experience</h2>
+      <p class="section-kicker">Mobile platforms, then AI systems</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-col">
+        <ol class="timeline">
+          <li><div class="t-when">Aug 2026 to present</div><div class="t-what"><strong>AutoScout24</strong><span>Software Engineer - AI Enabler</span></div></li>
+          <li><div class="t-when">Dec 2024 to Jul 2026</div><div class="t-what"><strong>Vestiaire Collective</strong><span>Principal Software Engineer - iOS</span></div></li>
+          <li><div class="t-when">2018 to 2024</div><div class="t-what"><strong>Delivery Hero, Choco, Personio</strong><span>Staff and principal mobile engineering roles</span></div></li>
+          <li><div class="t-when">2011 to 2018</div><div class="t-what"><strong>Earlier: HERE, Belkin, Fidelity, Infosys</strong></div></li>
+        </ol>
+      </div>
+      <div class="principles">
+        <h3>Principles</h3>
+        <dl>
+          <dt>Human first</dt><dd>Agents propose, people decide.</dd>
+          <dt>Specify behavior</dt><dd>Clear contracts before clever improvisation.</dd>
+          <dt>Evidence over adjectives</dt><dd>Show working artifacts and honest boundaries.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-intro">
+      <h2>Contact</h2>
+      <p>Open to thoughtful conversations about mobile platforms, dependable AI-assisted engineering, and auditable agent systems.</p>
+    </div>
+    <div class="link-group">
+      <h3>Identity</h3>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/singhjasveer/">LinkedIn</a></li>
+        <li><a href="https://x.com/_Jasveer_Singh_">X</a></li>
+        <li><a href="https://singhjasveer.substack.com/">Substack</a></li>
+        <li><a href="https://www.instagram.com/me._.Jazz/">Instagram (Private)</a></li>
+      </ul>
+    </div>
+    <div class="link-group">
+      <h3>Build and questions</h3>
+      <ul>
+        <li><a href="https://github.com/jazz-mobility">GitHub main</a></li>
+        <li><a href="https://github.com/jasveer-ai">GitHub AI</a></li>
+        <li><a href="https://stackoverflow.com/users/3159926/jasveer-singh">Stack Overflow</a></li>
+        <li><a href="https://huggingface.co/JasveerSingh">Hugging Face</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
